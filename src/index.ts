@@ -1,6 +1,6 @@
 import express, { Application, Request, Response } from "express";
 import dotenv from "dotenv";
-import { Database } from "./database/db";
+import { Database } from "./database/Database";
 
 dotenv.config();
 

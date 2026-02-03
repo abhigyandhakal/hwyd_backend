@@ -1,12 +1,12 @@
 import knex, { Knex } from "knex";
-import { getConfig } from "./knexfile";
+import { loadDbConfig } from "../config/db";
 
 export class Database {
   private static instance: Knex;
 
   static async init(): Promise<void> {
     if (!Database.instance) {
-      const config = await getConfig();
+      const config = await loadDbConfig();
       Database.instance = knex(config);
     }
   }

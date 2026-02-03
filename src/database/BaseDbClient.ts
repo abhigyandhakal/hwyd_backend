@@ -1,5 +1,5 @@
 import { Knex } from "knex";
-import { Database } from "./db";
+import { Database } from "./Database";
 
 export abstract class BaseDbClient {
   protected readonly db: Knex;
