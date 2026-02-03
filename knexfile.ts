@@ -1,5 +1,5 @@
 import type { Knex } from "knex";
-import { loadDbConfigSync } from "./src/config/db";
+import { loadDbConfigSync } from "./src/config/dbConfig";
 
 const dbConfig = loadDbConfigSync();
 const env = process.env.NODE_ENV || "development";

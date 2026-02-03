@@ -1,5 +1,5 @@
 import knex, { Knex } from "knex";
-import { loadDbConfig } from "../config/db";
+import { loadDbConfig } from "../config/dbConfig";
 
 export class Database {
   private static instance: Knex;
